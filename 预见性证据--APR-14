@@ -1,0 +1,10 @@
+
+PS C:\Users\Administrator>  Get-FileHash "E:\工作用- 富途案\预见性证据 APR 14 - 时间戳 哈希值 生成\预见性证据-APR-14--文字内容.docx" -Algorithm SHA256
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          76F752BFEAF467E276A88D14928456DFF4F42BDAECAFB3AC9C331D2E77B71B39       E:\工作用- 富途案\预见性证据 ...
+
+
+PS C:\Users\Administrator>
+
